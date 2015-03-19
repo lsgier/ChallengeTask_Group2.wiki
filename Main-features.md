@@ -11,3 +11,4 @@ Features that need to be implemented for the final product (and translated to us
 
 ## Core features
 * Mount file system with [FUSE](/Resources#fuse)
+* Conflict resolution strategy (vDHT will be discussed in lecture 6, on 24.03.2015)
