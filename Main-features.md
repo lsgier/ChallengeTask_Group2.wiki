@@ -1,4 +1,4 @@
-Features that need to be implemented for the final product (and translated to user stories for the scrum process). --> see the "User stories" page
+Features that need to be implemented for the final product (and translated to user stories for the scrum process). --> see the "User Stories" page
 
 ***
 
