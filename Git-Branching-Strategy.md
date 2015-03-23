@@ -1,0 +1,12 @@
+What I would suggest is the following:
+
+We bascially have two branches: master and dev (and maybe feature branches)
+
++ master: This is a branch that always consists of a code base that has been tested and verified.
++ dev: This branch is our "integration branch": If we implemented new features we can push it to this branch. After testing and verifying that it's stable, we can merge it to the master branch.
++ feature branch: If a feature we would like to include is rather big, we could create a subbranch (of the dev branch) and work there.
+
+The important thing in my opinion is to pull everytime someone starts working and to push everytime someone stops working. This is in my opinion the best way to reduce merging conflicts.
+
+Tell me what you think.
+(Livio)
