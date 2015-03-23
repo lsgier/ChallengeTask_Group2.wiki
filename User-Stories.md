@@ -8,3 +8,4 @@ The following is a list of user stories, which can later be added to the product
 + As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without crashing the system.
 + As a user of the P2P-Filesystem, I want the filesystem to support the following operations: Create, modify, delete, and read, so that I can abstract the fact that I have a P2P system and use this filesystem like any other filesystem.
 + As a user of the P2P-Filesystem, I want the filesystem to be mountable with FUSE, so that I can have the whole filesystem in userspace.
++ As a user of the P2P-Filesystem, I want the filesystem to support a consistency model, so that I can resolve conflicts.
