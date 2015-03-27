@@ -2,11 +2,11 @@
 
 The following is a list of epics, which are split apart into user stories and which in turn form the backlog
 
-+ 1  As a user of the P2P-Filesystem, I want to be able to join the network as a peer, so that I can participate in the FS as an additional storage space.
-+ 2 As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without 1crashing the system.
-+ 3 As a user of the P2P-Filesystem, I want the filesystem to support the following operations: Create, modify, delete, and read, so that I can abstract the fact that I have a P2P system and use this filesystem like any other filesystem.
-4 As a user of the P2P-Filesystem, I want the filesystem to be mountable with FUSE, so that I can have the whole filesystem in user space.
-5 As a user of the P2P-Filesystem, I want the filesystem to support a consistency model, so that conflicts can be resolved.
++ As a user of the P2P-Filesystem, I want to be able to join the network as a peer, so that I can participate in the FS as an additional storage space.
++ As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without 1crashing the system.
++ As a user of the P2P-Filesystem, I want the filesystem to support the following operations: Create, modify, delete, and read, so that I can abstract the fact that I have a P2P system and use this filesystem like any other filesystem.
++ As a user of the P2P-Filesystem, I want the filesystem to be mountable with FUSE, so that I can have the whole filesystem in user space.
++ As a user of the P2P-Filesystem, I want the filesystem to support a consistency model, so that conflicts can be resolved.
 
 #User Stories
 
