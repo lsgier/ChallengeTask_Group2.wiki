@@ -16,8 +16,8 @@ The following is a list of user stories, which can later be added to the product
 + As a user of the P2PFS, I want to be able to bootstrap into the network, so that I know other peers and they also know me.
 + asdf 
 
-+ As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without crashing the system.
-++ As a user of the P2PFS, I want the content to be replicated across several peers, so that the availability is ensured.
+2 As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without crashing the system.
++ As a user of the P2PFS, I want the content to be replicated across several peers, so that the availability is ensured.
 
 + As a user of the P2P-Filesystem, I want the filesystem to support the following operations: Create, modify, delete, and read, so that I can abstract the fact that I have a P2P system and use this filesystem like any other filesystem.
 ++ As a user of the P2P-Filesystem, I want to be able to create files and directories, so that I can introduce new data in the tree.
