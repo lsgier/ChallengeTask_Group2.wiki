@@ -12,9 +12,9 @@ The following is a list of epics, which are split apart into user stories and wh
 
 The following is a list of user stories, which can later be added to the product backlog.
 
-+ As a user of the P2P-Filesystem, I want to be able to join the network as a peer, so that I can participate in the FS as an additional storage space.
-++ As a user of the P2PFS, I want to be able to bootstrap into the network, so that I know other peers and they also know me.
-++ 
+1 As a user of the P2P-Filesystem, I want to be able to join the network as a peer, so that I can participate in the FS as an additional storage space.
++ As a user of the P2PFS, I want to be able to bootstrap into the network, so that I know other peers and they also know me.
++ asdf 
 
 + As a user of the P2P-Filesystem, I want the P2P system to be robust, so that I can remove nodes without crashing the system.
 ++ As a user of the P2PFS, I want the content to be replicated across several peers, so that the availability is ensured.
