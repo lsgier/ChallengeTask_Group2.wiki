@@ -10,3 +10,5 @@ The important thing in my opinion is to pull everytime someone starts working an
 
 Tell me what you think.
 (Livio)
+
+Riccardo: sounds very good. So, we are always syncronizing our Laptop with the dev branch?
