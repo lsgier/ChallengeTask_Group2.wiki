@@ -29,7 +29,7 @@ src/main/challengetask.group02.fsstructure
 
 The corresponding testing code is being put into the corresponding testing folder:
 
-src/test/challengetask.group02.fs-strcture
+src/test/challengetask.group02.fsstructure
 
 If the class we want to test is called "Files.java", we name our testing class "FilesTest.java", we just add "Test" at the end of the name.
 
