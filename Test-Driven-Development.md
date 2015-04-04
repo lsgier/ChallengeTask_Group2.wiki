@@ -27,6 +27,6 @@ src/test/challengetask/group02/fs-strcture/...
 If the class we want to test is called "Files.java", we name our testing class "FilesTest.java", we just add "Test" at the end of the name.
 
 + References
-[http://www.vogella.com/tutorials/JUnit/article.html](JUnit Tutorial)
-Mockito tutorial: [http://gojko.net/2009/10/23/mockito-in-six-easy-examples/](http://gojko.net/2009/10/23/mockito-in-six-easy-examples/)
-[http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1)
+[JUnit Tutorial](http://www.vogella.com/tutorials/JUnit/article.html)
+[Mockito Tutorial](http://gojko.net/2009/10/23/mockito-in-six-easy-examples/)
+[Mockito Documentation](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1)
