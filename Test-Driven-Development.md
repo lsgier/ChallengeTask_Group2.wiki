@@ -17,6 +17,7 @@ Regarding folder/package structure and naming conventions: Naming the following 
 We have two source folders in our project:
 
 src/main
+
 src/test
 
 The prefix for our package names is "challengetask.group02"
