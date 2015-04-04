@@ -10,7 +10,7 @@ Basically as much as possible. Writing tests for getter and setter methods is in
 
 + How to test?
 
-Basic isolated tests can be done with JUnit (there's a tutorial under References). Since JUnit only works with isolated classes/systems (which is not the case in our distributed p2p system), we use an additional mocking framework, called "Mockito" (also a tutorial under References). This allows us to do testing for the distributed parts as well by using Mockito to abstract away specific implementation code and dependencies. Mockito can be combined with JUnit, which means the testing methods are still written with JUnit, but Mockito helps with the above mentioned issues.
+Basic isolated tests can be done with JUnit (there's a tutorial at the bottom). Since JUnit only works with isolated classes/systems (which is not the case in our distributed p2p system), we use an additional mocking framework, called "Mockito" (also a tutorial at the bottom). This allows us to do testing for the distributed parts as well by using Mockito to abstract away specific implementation code and dependencies. Mockito can be combined with JUnit, which means the testing methods are still written with JUnit, but Mockito helps with the above mentioned issues.
 
 Regarding foler/package structure and naming conventions: Naming the following way makes sense (also done like that in TomP2P):
 
@@ -26,7 +26,6 @@ src/test/challengetask/group02/fs-strcture/...
 
 If the class we want to test is called "Files.java", we name our testing class "FilesTest.java", we just add "Test" at the end of the name.
 
-+ References
 1. [JUnit Tutorial](http://www.vogella.com/tutorials/JUnit/article.html)
 2. [Mockito Tutorial](http://gojko.net/2009/10/23/mockito-in-six-easy-examples/)
 3. [Mockito Documentation](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1)
