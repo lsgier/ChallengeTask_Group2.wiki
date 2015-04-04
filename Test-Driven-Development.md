@@ -12,7 +12,7 @@ Basically as much as possible. Writing tests for getter and setter methods is in
 
 Basic isolated tests can be done with JUnit (there's a tutorial at the bottom). Since JUnit only works with isolated classes/systems (which is not the case in our distributed p2p system), we use an additional mocking framework, called "Mockito" (also a tutorial at the bottom). This allows us to do testing for the distributed parts as well by using Mockito to abstract away specific implementation code and dependencies. Mockito can be combined with JUnit, which means the testing methods are still written with JUnit, but Mockito helps with the above mentioned issues.
 
-Regarding foler/package structure and naming conventions: Naming the following way makes sense (also done like that in TomP2P):
+Regarding folder/package structure and naming conventions: Naming the following way makes sense (also done like that in TomP2P):
 
 src/main/challengetask/group02/...
 
