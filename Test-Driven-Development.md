@@ -14,15 +14,21 @@ Basic isolated tests can be done with JUnit (there's a tutorial at the bottom). 
 
 Regarding folder/package structure and naming conventions: Naming the following way makes sense (also done like that in TomP2P):
 
-src/main/challengetask/group02/...
+We have two source folders in our project:
 
-Let's say we have a package called "fs-structure" in the above directory:
+src/main
+src/test
 
-src/main/challengetask/group02/fs-structure/...
+The prefix for our package names is "challengetask.group02"
 
-The corresponding testing code is being placed into the following folder:
+Let's say we have a package called "fsstructure":
 
-src/test/challengetask/group02/fs-strcture/...
+src/main/challengetask.group02
+src/main/challengetask.group02.fsstructure
+
+The corresponding testing code is being put into the corresponding testing folder:
+
+src/test/challengetask.group02.fs-strcture
 
 If the class we want to test is called "Files.java", we name our testing class "FilesTest.java", we just add "Test" at the end of the name.
 
