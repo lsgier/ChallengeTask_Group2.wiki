@@ -28,8 +28,6 @@ If the class we want to test is called "Files.java", we name our testing class "
 
 + References
 
-* JUnit tutorial:
-[http://www.vogella.com/tutorials/JUnit/article.html](http://www.vogella.com/tutorials/JUnit/article.html)
-* Mockito tutorial:
-[http://gojko.net/2009/10/23/mockito-in-six-easy-examples/](http://gojko.net/2009/10/23/mockito-in-six-easy-examples/)
+JUnit tutorial: [http://www.vogella.com/tutorials/JUnit/article.html](http://www.vogella.com/tutorials/JUnit/article.html)
+Mockito tutorial: [http://gojko.net/2009/10/23/mockito-in-six-easy-examples/](http://gojko.net/2009/10/23/mockito-in-six-easy-examples/)
 [http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html#1)
