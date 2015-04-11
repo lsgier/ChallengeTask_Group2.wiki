@@ -1,3 +1,7 @@
+##UML Diagram
+Here is a link to the diagram:
+https://www.lucidchart.com/documents/edit/b5d7d556-6350-4a85-b977-0621cabf1439?
+
 ## Packages
 * FS Structure
 * Controller
