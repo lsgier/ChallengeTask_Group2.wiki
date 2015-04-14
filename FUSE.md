@@ -6,9 +6,11 @@ The picture from the same page can help to understand it:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/FUSE_structure.svg/490px-FUSE_structure.svg.png)
 
-So, in two words: we are provided with the abstract class with some methods that have to be implemented and mount("/path/to/folder") method. When we run it, the kernel knows, that if user goes to the "/path/to/folder" directory, it needs not to ask HDD about it, but rather our code by invoking appropriate methods.
+So, in two words: we are provided with the abstract class with some methods that have to be implemented and mount("/path/to/folder") method. When we run it, the kernel knows, that if user goes to the "/path/to/folder" directory, it needs not to ask HDD about it, but rather our code by invoking appropriate methods. The example for such methods would be `public int readdir(final String path, final DirectoryFiller filler)` and `public int getattr(final String path, final StatWrapper stat)`. Most of the methods contain `String path` argument which is a normal path like `"/home/p2p/proj/readme.txt"`. Other arguments are often have to be "filled" with some values which will go to FUSE.
 
-Please check the HelloFS.java (not yet uploaded), which I extended with my comments.
+A short description of all the available methods can be found [here](https://metacpan.org/pod/Fuse) and [here](http://fuse.sourceforge.net/doxygen/structfuse__operations.html).
+
+I uploaded **(not yet)** HelloFS.java, which I extended with my comments. It is the most basic implementation.
 
 # Basic Operations #
 
