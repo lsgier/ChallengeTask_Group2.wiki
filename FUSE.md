@@ -18,11 +18,11 @@ I uploaded **(not yet)** HelloFS.java, which I extended with my comments. It is 
 # Basic Operations #
 All operations below are sorted by importance.
 ## Reading the Directory Content ##
-The method has got two arguments. First is traditionally the path, the second is the filler which we stuff with the names of children. Does not matter if it is a directory or a file or a simlink or a socket. It only needs the list of names.
+The method has got two arguments. First is traditionally the path, the second is the filler which we stuff with the names of children. Does not matter if it is a directory, file, simlink or a socket. It only needs the list of names.
 
-```
+```java
 public int readdir(final String path, final DirectoryFiller filler){
-    Entry[] entries = Controller.getDirChildrenEntries(path);
+    Entry[] entries = controller.getDirChildrenEntries(path);
     for (Entry entry : entries){        
         filler.add(entry.name); //entry.name is a standard java String
     }		
@@ -31,6 +31,19 @@ public int readdir(final String path, final DirectoryFiller filler){
 ```
 To know if the child is a file or a directory FUSE invokes 'getAttr()' on each entry, see the next section.
 
+## Getting Entry Attributest ##
+```java
+public int getattr(final String path, final StatWrapper stat)
+{
+    Entry entry = controller.getEntryByPath(path);
+    if (entry != null) {
+        if (entry.isDir()) stat.setMode(NodeType.DIRECTORY); //only that we have to know about dir
+        else stat.setMode(NodeType.FILE).size(entry.size()); //also the size
+	return 0; //all is OK
+    }
+    return -ErrorCodes.ENOENT(); //error, no such entry
+}
+```
 # Data Structures #
 
 # Advanced Operations #
