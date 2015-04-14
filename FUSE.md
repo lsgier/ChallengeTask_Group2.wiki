@@ -15,6 +15,18 @@ A short description of all the available methods can be found [here](https://met
 I uploaded **(not yet)** HelloFS.java, which I extended with my comments. It is the most basic implementation.
 
 # Basic Operations #
+## Reading the Directory Content ##
+The method has got two arguments. First is traditionally the path, the second is the filler which we stuff with the names of children. Does not matter if it is a directory or a file or a simlink or a socket. It only needs the list of names.
+
+`public int readdir(final String path, final DirectoryFiller filler){
+    Entry[] entries = Controller.getDirChildrenEntries(path);
+    for (Entry entry : entries){        
+        filler.add(entry.name); //entry.name is a standard java String
+    }		
+    return 0;
+}`
+
+To know if the child is a file or a directory FUSE invokes 'getAttr()' on each entry, see the next section.
 
 # Data Structures #
 
