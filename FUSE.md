@@ -1,1 +1,0 @@
-Here I will put everything about the FUSE: basic structure, operations that have to be implemented and data structures to operate with.
