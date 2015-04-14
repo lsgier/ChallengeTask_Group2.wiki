@@ -8,6 +8,7 @@ The picture from the same page can help to understand it:
 
 So, in two words: we are provided with the abstract class with some methods that have to be implemented and mount("/path/to/folder") method. When we run it, the kernel knows, that if user goes to the "/path/to/folder" directory, it needs not to ask HDD about it, but rather our code by invoking appropriate methods.
 
+Please check the HelloFS.java (not yet uploaded), which I extended with my comments.
 
 # Basic Operations #
 
