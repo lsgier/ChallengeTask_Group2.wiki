@@ -6,6 +6,8 @@ The picture from the same page can help to understand it:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/FUSE_structure.svg/490px-FUSE_structure.svg.png)
 
+On the top left corner there's a user request for a content of /tmp/fuse, which goes to the glibc, and then to the kernel which invokes the fuse lib which goes up and finally ends up somewhere in the implementation of the FUSE interface. In our case, the FUSE-JNA system would be in between "./hello /tmp/fuse" and "libfuse" blocks. And yes, [https://en.wikipedia.org/wiki/Java_Native_Access](JNA) is a Java lib that allows to execute C code from Java.
+
 So, in two words: we are provided with the abstract class with some methods that have to be implemented and mount("/path/to/folder") method. When we run it, the kernel knows, that if user goes to the "/path/to/folder" directory, it needs not to ask HDD about it, but rather our code by invoking appropriate methods. The example for such methods would be `public int readdir(final String path, final DirectoryFiller filler)` and `public int getattr(final String path, final StatWrapper stat)`. Most of the methods contain `String path` argument which is a normal path like `"/home/p2p/proj/readme.txt"`. Other arguments are often have to be "filled" with some values which will go to FUSE.
 
 A short description of all the available methods can be found [here](https://metacpan.org/pod/Fuse) and [here](http://fuse.sourceforge.net/doxygen/structfuse__operations.html).
