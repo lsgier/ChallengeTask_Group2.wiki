@@ -19,7 +19,7 @@ I uploaded **(not yet)** HelloFS.java, which I extended with my comments. It is 
 The method has got two arguments. First is traditionally the path, the second is the filler which we stuff with the names of children. Does not matter if it is a directory or a file or a simlink or a socket. It only needs the list of names.
 
 `public int readdir(final String path, final DirectoryFiller filler){
-    Entry[] entries = Controller.getDirChildrenEntries(path);
+        Entry[] entries = Controller.getDirChildrenEntries(path);
     for (Entry entry : entries){        
         filler.add(entry.name); //entry.name is a standard java String
     }		
