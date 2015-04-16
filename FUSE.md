@@ -4,8 +4,11 @@ To learn about the methods that must be implemented go there [directly](#basic-o
 **IMPORTANT**
 There's already the working sample code in our repo, to run it go to the project root and run
 ```
+mvn clean compile assembly:single
 sudo runner/run.sh /mount/point/dir
 ```
+The line 1 will create the executable jar, the second one will run it with root rights.
+
 By far works only under the root, but currently working on this. Have no idea how it will behave on OSX.
 Mount dir will be created if it does not exist.
 
