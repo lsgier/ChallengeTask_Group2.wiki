@@ -100,6 +100,7 @@ public int rename(final String path, final String newName){
     //controller.rename(path, newName);
     //return 0 if OK otherwise return appropriate error code.
 }
+```
 
 # Error Codes #
 
