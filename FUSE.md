@@ -49,15 +49,38 @@ public int getattr(final String path, final StatWrapper stat)
 ## Reading File ##
 For reading the file we provided with the path to the file fuse wants to read plus the buffer to stuff with data along with offset and size of the content to read.
 ```java
-@Override
-    public int read(final String path, final ByteBuffer buffer, final long size, final long offset, final FileInfoWrapper info)
-    {       
-        final String s = controller.readFile(path, offset, size); 
-	buffer.put(s.getBytes());
-	return s.getBytes().length;
-    }
+public int read(final String path, final ByteBuffer buffer, final long size, final long offset, final FileInfoWrapper info)
+{       
+    final String s = controller.readFile(path, offset, size); 
+    buffer.put(s.getBytes());
+    return s.getBytes().length;
+}
 ```
 So, the one thing to keep in mind is to have the ability to read not the whole content of the file, but rather the parts of it.
+
+## Creating files and directories ##
+Two methods work in a similar manner:
+```java
+public int create(final String path, final ModeWrapper mode, final FileInfoWrapper info)
+{
+   if (controller.fileExists(path)){
+       return -ErrorCodes.EEXIST();
+   } else {
+       if (controller.createFile(path){
+           return 0; //all is OK
+       } else {
+           return -ErrorCodes.ENOENT();
+       }
+   }
+}
+
+public int mkdir(final String path, final ModeWrapper mode){
+    //works the same way as create()
+    //have to check if dir already exists
+    //create it
+    //return 0 if all is OK, and error if something went wrong
+}
+```
 
 # Data Structures #
 
