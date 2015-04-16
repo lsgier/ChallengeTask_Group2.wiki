@@ -16,7 +16,8 @@ A short description of all the available methods can be found [here](https://met
 I uploaded **(not yet)** HelloFS.java, which I extended with my comments. It is the most basic implementation.
 
 # Basic Operations #
-All operations below are sorted by importance.
+All operations below are sorted by importance. The chapter Error Codes contains the description of the most relevant (for our project) errors.
+
 ## Reading the Directory Content ##
 The method has got two arguments. First is traditionally the path, the second is the filler which we stuff with the names of children. Does not matter if it is a directory, file, simlink or a socket. It only needs the list of names.
 
@@ -81,6 +82,26 @@ public int mkdir(final String path, final ModeWrapper mode){
     //return 0 if all is OK, and error if something went wrong
 }
 ```
+
+## Removing and renaming ##
+```java
+//to delete file this method must be defined
+public int unlink(final String path){
+    //if (controller.deleteFile(path)) return 0;
+    //else return appropriate error
+}
+//deleting directories
+public int rmdir(final String path){
+    //same as before
+    //but have to remember that everything will be deleted recursively
+}
+//renaming is also simple
+public int rename(final String path, final String newName){
+    //controller.rename(path, newName);
+    //return 0 if OK otherwise return appropriate error code.
+}
+
+# Error Codes #
 
 # Data Structures #
 
