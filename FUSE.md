@@ -1,6 +1,7 @@
 Page About Filesystem in Userspace: what it is, how it works and what operations have to be implemented.
 To learn about the methods that must be implemented go there [directly](#basic-operations).
 
+**IMPORTANT**
 There's already the working sample code in our repo, to run it go to the project root and run
 ```
 sudo runner/run.sh /mount/point/dir
