@@ -31,7 +31,8 @@ public int readdir(final String path, final DirectoryFiller filler){
 ```
 To know if the child is a file or a directory FUSE invokes 'getAttr()' on each entry, see the next section.
 
-## Getting Entry Attributest ##
+## Getting Entry Attributes ##
+After directory content is read, this method is invoked.
 ```java
 public int getattr(final String path, final StatWrapper stat)
 {
@@ -44,6 +45,20 @@ public int getattr(final String path, final StatWrapper stat)
     return -ErrorCodes.ENOENT(); //error, no such entry
 }
 ```
+
+## Reading File ##
+For reading the file we provided with the path to the file fuse wants to read plus the buffer to stuff with data along with offset and size of the content to read.
+```java
+@Override
+    public int read(final String path, final ByteBuffer buffer, final long size, final long offset, final FileInfoWrapper info)
+    {       
+        final String s = controller.readFile(path, offset, size); 
+	buffer.put(s.getBytes());
+	return s.getBytes().length;
+    }
+```
+So, the one thing to keep in mind is to have the ability to read not the whole content of the file, but rather the parts of it.
+
 # Data Structures #
 
 # Advanced Operations #
