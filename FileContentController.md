@@ -2,5 +2,14 @@ The goal is to give a short overview of the FileContentController, whose task is
 
 - public File createFile(String fileName, byte[] content) {}
 
+asdfasdfa
+w
+f
+wd
+f
+wd
+f
 
+- public byte[] getFileContent(File file) {}
 
+sdsd
