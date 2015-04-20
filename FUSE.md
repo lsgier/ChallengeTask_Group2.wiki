@@ -5,7 +5,7 @@ To learn about the methods that must be implemented go there [directly](#basic-o
 On linux machine before running the fuse code:
 ```
 sudo usermod -aG fuse your-username
-sudo exec su -l $USER
+exec su -l $USER
 ```
 And reboot the machine.
 
