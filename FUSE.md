@@ -2,11 +2,20 @@ Page About Filesystem in Userspace: what it is, how it works and what operations
 To learn about the methods that must be implemented go there [directly](#basic-operations).
 
 **IMPORTANT**
-There's already the working sample code in our repo, to run it go to the project root and run
+On linux machine before running the fuse code:
 ```
-mvn clean compile assembly:single
-sudo runner/run.sh /mount/point/dir
+sudo usermod -aG fuse your-username
+sudo exec su -l $USER
 ```
+And reboot the machine.
+
+That will allow to run the actual code without root rights.
+
+To run the fuse code (branch fuserunner), go to the project root and run
+```
+runner/run.sh /mount/point/dir
+```
+Or add the argument "/mount/point/dir" to the Run class and can run it from the IDE directly.
 The line 1 will create the executable jar, the second one will run it with root rights.
 
 By far works only under the root, but currently working on this. Have no idea how it will behave on OSX.
