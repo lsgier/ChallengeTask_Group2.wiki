@@ -1,12 +1,11 @@
 ## Good News ##
-I've created a sandbox for testing our FS.
-!!!IMPORTANT files are still being uploaded, so can just install the VirtualBox if it is not installed.
+Now we can use a sandbox for testing our FS.
 
 The sandbox is nothing but a VirtualBox image, inside Debian 7 without any traces of UI. Allows to run several jars under different IP addresses. Easy to install and use.
 
 ### Installation ###
 1. This is a VirtualBox image, virtualbox have to be installed (```sudo apt-get install virtualbox``` on linux, for Mac there are .dmg on [vb download page](https://www.virtualbox.org/wiki/Downloads) 
-2. Download the image from google drive: p2pSandbox.ova
+2. Download the image from google drive: [p2pSandbox.ova](https://drive.google.com/open?id=0B_8NzRSYN3mTalZjQURaRld1cHM&authuser=0)
 3. Open VirtualBox, go to File -> Import Appliance and select the downloaded file.
 4. Click Next, and set checkbox "Reinitialize the MAC..."
 5. When it is added, right-click to newly added machine and go to Settings -> Shared Folders, there you'll see one, have to change the path (but leave the name and automount set to true). The path can be any folder on your local drive. It is needed only for one reason: will put the jar with the FS there.
@@ -14,7 +13,7 @@ The sandbox is nothing but a VirtualBox image, inside Debian 7 without any trace
 Steps 3-5 can be repeated several times in order to get more machines. Each sandbox will require 2.5G of disk space and will occupy not more than 300M of RAM. Current network settings put host machine and all sandboxes into one network, so host can be an initial peer.
 
 ### Usage ###
-1. Download the [p2pfs.jar](drive.google.com) or create one from the current code (```mvn clean compile assembly:single``` from /ChallengeTask_Group2, the compiled p2pfs.jar will be in target/
+1. Download the [p2pfs.jar !can be very, very old](https://drive.google.com/open?id=0B_8NzRSYN3mTbE51VzUydHV3VGM&authuser=0) or create one from the current code (```mvn clean compile assembly:single``` from /ChallengeTask_Group2, the compiled p2pfs.jar will be in target/
 2. Copy this jar to the shared folder that was defined in step 5 of Installation.
 3. If you know the "Host Key" can go to the next step. If no, can find it out in VirtualBox File -> Preferences -> Input -> Virtual Machine -> Host Key Combination. On linux it is usually a right Ctrl. The shortcut is needed to "escape" from the virtual machine.
 4. Start the machine
