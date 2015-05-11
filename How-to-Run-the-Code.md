@@ -1,11 +1,5 @@
-This applies for the code in branch "dhtEntryHelper".
-All operations do not require root rights and have to be run from project root dir.
-
-The set of scripts allows to create as much peers as you want without using VirtualBox. The trick is to use different port numbers (all peers run on 127.0.0.1). Master will be assigned with port 4000 and all future peers will have 400+peer_number.
-
-```mountpointroot``` which you will find in the instructions refers to the directory which will be the base path for all the mounted directories: master slave will get his ```/mountpointroot/master``` dir (will be created by the script), other peers will be mounted to ```/mountpointroot/peer#``` where # is a peer number. Directory creation and cleanup routine is handled by script. The only requirement is that /mountpointroot have to exist before running master on it.
-
-For example: you create the directory ```/home/user/fusemount/``` and after run the scripts from steps below. Every time you see ```/mountpointroot``` as a parameter, type ```/home/user/fusemount```.
+There are two types of runner scripts: local and standalone.
+First one allows to run several instances of peers on the same IP using different port numbers, the second one is just standalone.
 
 # 1. Build jar #
 just type ```runner/mkjar.sh```
@@ -13,14 +7,22 @@ this will create the runnable p2pfs.jar inside /target dir
 
 !!!IMPORTANT!!! for Eclipse users: I commented out ```<pluginManagement>``` closing and opening tags. That's fun, but this does not work with Intellij Idea (but needs to be there for Eclipse).
 
-# 2. Run Master #
-```runner/master.sh /mountpointroot```
+# 2. Local Peers #
+First need to run master peer:
+```runner/local-master.sh /mountpointroot```
+After that can run additional peers:
+```runner/local-master.sh /mountpointroot PEER_NUMBER```
+**/mountpointroot** will be a home directory for all mounted filesystems. It has to exist and it has to be empty. Inside this directory script will create following structure:
+```/mountpointroot/master``` for master peer
+and set of ```/mountpointroot/PEER_NUMBER``` dirs for each peer.
+where PEER_NUMBER is an integer [1..99]
 
-# 3. Run Other Peers #
-```runner/additional.sh /mountpointroot PEER#```
-where PEER# is an integer [1..99]
-- the code will not allow to run two peers with the same number
-- the code will not allow to enter 0
+# 3. Standalone Peers #
+```standalone.sh /mountpointroot [bootstrapIP]```
+First run "server" without bootstrapIP param, after that for each peer have to specify this parameter.
+!!!IMPORTANT!!! when running standalone version, script standalone.sh have to be in the same directory as p2pfs.jar.
 
-The only problem is that master have to be running, there's no checks for that.
-
+# 4. Logging #
+Application will also create log file in the same directory where p2pfs.jar is located. 
+When running in local mode there will be several logs (master.peer.log and several PORT.peer.log) so each peer will have it's own log.
+Standalone mode of course implies that only single instance of jar will be run.
