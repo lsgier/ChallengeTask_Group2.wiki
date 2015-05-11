@@ -11,7 +11,7 @@ this will create the runnable p2pfs.jar inside /target dir
 First need to run master peer:
 ```runner/local-master.sh /mountpointroot```
 After that can run additional peers:
-```runner/local-master.sh /mountpointroot PEER_NUMBER```
+```runner/local-additional.sh /mountpointroot PEER_NUMBER```
 **/mountpointroot** will be a home directory for all mounted filesystems. It has to exist and it has to be empty. Inside this directory script will create following structure:
 ```/mountpointroot/master``` for master peer
 and set of ```/mountpointroot/PEER_NUMBER``` dirs for each peer.
