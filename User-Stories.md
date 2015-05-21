@@ -1,11 +1,4 @@
-User Stories Update:
-
-What we need is one (or several) user stories regarding the FUSE concept:
-
-+ Getting to know the JNA software we use for mounting (https://github.com/EtiennePerot/fuse-jna)
-+ Study the interfaces we need from fuse-jna
-+ Build a prototype/demo filesystem for experimenting
-
+A more updated version of our user stories can be found on [Trello](https://trello.com/b/ylcjsnyd/challenge-task)
 
 #Epics (regarding requirements)
 
