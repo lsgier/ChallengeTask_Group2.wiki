@@ -1,13 +1,12 @@
+This page should give an overview over the architectural and design aspects of our project
+
 ##UML Diagram
-Here is a link to the diagram:  
 
-https://drive.draw.io/#G0B_8NzRSYN3mTZVZjeEQ3b2t6MEE
-
-***
-
+[Basic UML Diagram](https://www.dropbox.com/s/6izszqmyiugjdmu/uml_diagram.pdf?dl=0)
+This diagram isn't complete on purpose. The main goal is to show the basic structure and mainly the static view of the basic packages of the filesystem. More precise explanation follows below
 
 ## Packages
-* FS Structure
+* fstructure
 * Controller
 
 ### Operations (done by the controllers)
