@@ -3,7 +3,7 @@ The two methods are writeFile(...) and readFile(...), which write data to blocks
 
 - **public int writeFile(File file, ByteBuffer buffer, long bufSize, long writeOffset) throws BusyException {...}**
 
-We split our files into blocks of constant size (constant can be accessed through __challengetask.group02.Constants__
+We split our files into blocks of constant size (constant can be accessed through _challengetask.group02.Constants_
 
 
 
