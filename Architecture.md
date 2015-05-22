@@ -29,7 +29,7 @@ This is our TomP2P/DHT layer. It is only used and called from the controller cla
 
 **group02.prototype**
 
-Our prototype and the entrypoint of our project, used for starting the bootstrap peer and any other peer.
+Our prototype and the entrypoint of our project, used for starting the bootstrap peer and any other peer(s).
 
 ##Further design aspects
 The implementation of the _TreeController_ follows the [Strategy Pattern](https://en.wikipedia.org/wiki/Strategy_pattern): The basic idea behind this approach is to keep the option open for other approaches of dealing with the filesystem. We were not sure whether caching will be needed at a later point and the strategy pattern allows us to just switch the implementation (one line of code change, instantiating the potential _CacheTreeController_ instead of the _TreeController_).
