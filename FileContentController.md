@@ -3,7 +3,7 @@ The two methods are _writeFile(...)_ and _readFile(...)_, which write data to bl
 
 **public int writeFile(File file, ByteBuffer buffer, long bufSize, long writeOffset) throws BusyException {...}**
 
-We split our files into blocks of constant size (constant can be accessed through _challengetask.group02.Constants_
+We split our files into blocks of constant size (constant can be accessed through _challengetask.group02.Constants_)
 The arguments are the file, which the data has to be written into, the buffer constaining the data, the size that has to be written and the offset indicating where to start writing.
 The main loop of the method creates new blocks of constant size, assigns the blocks to the file and pushes the blocks into the DHT.
 At the end the file itself is pushed into the DHT.
