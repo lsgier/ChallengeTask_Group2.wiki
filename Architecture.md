@@ -7,6 +7,9 @@ This diagram isn't complete on purpose. The main goal is to show the basic struc
 
 ## Packages
 * group02
+
+Bla blah random edit
+
 * group02.fsstructure
 * group02.controller
 * group02.fuserunner
