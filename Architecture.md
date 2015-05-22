@@ -31,10 +31,5 @@ This is our TomP2P/DHT layer. It is only used and called from the controller cla
 
 Our prototype and the entrypoint of our project, used for starting the bootstrap peer and any other peer.
 
-## Operations (done by the controllers)
-The filesystem operations (Create, Read, List Directory...) can be called from the **controller object**. The implementation of the FS operations follow the strategy pattern: The controller object stores objects which implement the operations and calls these operations when a FS operation from the controller is invoked. That way we have a very modular system and we can have multiple implementations of operations. To choose which implementation of an operation should actually be used, you just tell the controller object which operation objects to take.
-
-Controllers get a reference to the local peer object upon instantiation to get access to the DHT.
-
-The controller methods return directory or file objects (from the fsstructure package) or simple arraylists of names.
-
+##Further design aspects
+The implementation of the _TreeController_ follows the [Strategy Pattern](https://en.wikipedia.org/wiki/Strategy_pattern): The basic idea behind this approach is to keep the option open for other approaches of dealing with the filesystem. We were not sure whether caching will be needed at a later point and the strategy pattern allows us to just switch the implementation (one line of code change, instantiating the potential _CacheTreeController_ instead of the _TreeController_).
