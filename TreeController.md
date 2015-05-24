@@ -1,1 +1,1 @@
-text
+As mentioned in the section [Architecture](/Architecture)
