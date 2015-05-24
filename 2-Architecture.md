@@ -21,7 +21,7 @@ Consists of all entities that make up the filesystem logic and are stored in the
 **group02.controller**
 
 The task of the controller classes is to navigate/modify/write/read etc. within the filesystem.
-The _TreeController_ is mostly used to navigate within the directory tree while the _FileContentController_ is responsible for writing and reading to and from a file.
+The [_TreeController_](/lisgie/ChallengeTask_Group2/wiki/4-TreeController) is mostly used to navigate within the directory tree while the [_FileContentController_](/lisgie/ChallengeTask_Group2/wiki/3-FileContentController) is responsible for writing and reading to and from a file.
 
 **group02.fuserunner**
 
