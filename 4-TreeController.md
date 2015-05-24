@@ -3,3 +3,5 @@ This leaves the concrete implementation flexible and modular while at the same t
 
 The TreeController covers the functionalities that are concerned with traversing, viewing and modifying the linked tree structure consisting of file and directory nodes stored in the DHT. It's methods are mainly invoked via FUSE entry points.  
 It does not at all deal with actual file contents, i.e. "blocks".
+
+### Functionality
