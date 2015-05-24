@@ -7,5 +7,9 @@ It does not at all deal with actual file contents, i.e. "blocks".
 ### Functionality
 The [TreeControllerStrategy interface](lisgie/ChallengeTask_Group2/blob/master/src/main/challengetask/group02/controllers/TreeControllerStrategy.java) provides a clear overview of the functionality covered by the TreeController. While most methods are plain and simple, some may not be intuitively clear and others are of interest because of their implementation. These methods will be covered in detail below.
 
-`**Entry findEntry(String path) throws IOException, ClassNotFoundException, FsException {...}**`
+**Entry findEntry(String path) throws IOException, ClassNotFoundException, FsException {...}**
 
+This method expects an absolute path starting at the root ("/"). It returns the last elemnt of this path. In our system, the root Entry node always has the key ZERO. First, this Directory Entry is downloaded from the DHT.  
+The `path` is split up into subpaths. The method iterates through this subpaths, always searching for the next child in the current Directory Entry.  
+The current implementation uses a simple cache ([SimpleCache by Christian Schenk](http://www.christianschenk.org/blog/implementing-a-simple-cache-with-java/)) which is used to store previously resolved Entries with their whole path string as a key. Before anything else is done the cache is checked. The cache stores objects for a defined time.  
+This cache is important in certain situations. When a new file is uploaded into our file system hundreds of Blocks might have to be written and uploaded. Because of the atomicity of adding one Block, for each Block the File Entry has to be downloaded from the DHT, modified, and uploaded again. If a File is deep in the file system tree this means at least one DHT request for each sub folder for each Block. With the cache the path to the file has to be resolved only about once per second (depending on the cache expiration time).
