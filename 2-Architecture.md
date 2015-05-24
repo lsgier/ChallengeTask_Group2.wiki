@@ -12,7 +12,9 @@ This is the place for configurations, e.g. blocksize.
 
 **group02.fsstructure**
 
-Consists of all entities belongig to the filesystem logic: Entry, Directory, File, Meta.
+Consists of all entities that make up the filesystem logic and are stored in the DHT: Entry, Directory, File, Meta. Meta objects are not autonomously stored in the DHT but are a property of a Directory or a File object.
+* Entry: This abstract superclass contains all the properties and functionalities that are shared by Directories and Files. Both Directories and Files are nodes in the filesystem and have the following properties: 
+** asdf
 
 **group02.controller**
 
