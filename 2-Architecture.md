@@ -21,7 +21,11 @@ Consists of all entities that make up the filesystem logic and are stored in the
 **group02.controller**
 
 The task of the controller classes is to navigate/modify/write/read etc. within the filesystem.
-The [_TreeController_](/lisgie/ChallengeTask_Group2/wiki/4-TreeController) is mostly used to navigate within the directory tree while the [_FileContentController_](/lisgie/ChallengeTask_Group2/wiki/3-FileContentController) is responsible for writing and reading to and from a file.
+The [_TreeController_](/lisgie/ChallengeTask_Group2/wiki/4-TreeController) is mostly used to navigate within the directory tree while the [_FileContentController_](/lisgie/ChallengeTask_Group2/wiki/3-FileContentController) is responsible for writing and reading to and from a file.  
+
+The controllers use the DHTPutGetHelper class to get and put objects from and to the TomP2P DHT. The methods from this helper class used by the controllers are more or less atomic so that they can be implemented with vDHT.
+
+In case of failure, e.g. a method to add a child node was invoked on a path pointing to a file, the controllers throw exceptions corresponding with the failure. These exceptions (subclasses of FsException) are caught in the FuseRunner where they are translated to the corresponding FUSE Error Codes so that the user gets sees the right error message.
 
 **group02.fuserunner**
 
