@@ -1,1 +1,2 @@
-As mentioned in the section [Architecture](/Architecture)
+As mentioned in the section [Architecture](/lisgie/ChallengeTask_Group2/wiki/Architecture) the implementation of the TreeController follows the strategy pattern. The implementation differs from the conventional pattern in that the Controller Context does not only use an implemented strategy of the TreeController, but also of the FileContentController.
+This leaves the concrete implementation flexible and modular while at the same time providing a single class (the ControllerContext) which covers all the functionality needed by FUSE.
