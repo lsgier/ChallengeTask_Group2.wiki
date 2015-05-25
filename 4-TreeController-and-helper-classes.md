@@ -5,7 +5,7 @@ The TreeController covers the functionalities that are concerned with traversing
 It does not at all deal with actual file contents, i.e. "blocks".
 
 ### Functionality
-The [TreeController interface](lisgie/ChallengeTask_Group2/blob/master/src/main/challengetask/group02/controllers/ITreeController.java) provides a clear overview of the functionality covered by the TreeController. While most methods are plain and simple, some may not be intuitively clear and others are of interest because of their implementation. These methods will be covered in detail below.
+The [TreeController interface](https://github.com/lisgie/ChallengeTask_Group2/blob/master/src/main/challengetask/group02/controllers/ITreeController.java) provides a clear overview of the functionality covered by the TreeController. While most methods are plain and simple, some may not be intuitively clear and others are of interest because of their implementation. These methods will be covered in detail below.
 
 **Entry findEntry(String path) throws IOException, ClassNotFoundException, FsException {...}**
 
