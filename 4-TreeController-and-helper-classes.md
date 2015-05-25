@@ -7,7 +7,7 @@ It does not at all deal with actual file contents, i.e. "blocks".
 ### Functionality
 The [TreeController interface](https://github.com/lisgie/ChallengeTask_Group2/blob/master/src/main/challengetask/group02/controllers/ITreeController.java) provides a clear overview of the functionality covered by the TreeController. While most methods are plain and simple, some may not be intuitively clear and others are of interest because of their implementation. These methods will be covered in detail below.
 
-**Entry findEntry(String path) throws IOException, ClassNotFoundException, FsException {...}**
+**PathResolver.java: Entry resolvePath(String path) throws IOException, ClassNotFoundException, FsException {...}**
 
 This method expects an absolute path starting at the root ("/"). It returns the last elemnt of this path. In our system, the root Entry node always has the key ZERO. First, this Directory Entry is downloaded from the DHT.  
 The `path` is split up into subpaths. The method iterates through this subpaths, always searching for the next child in the current Directory Entry.  
