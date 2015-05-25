@@ -1,4 +1,4 @@
-As mentioned in the section [Architecture](/lisgie/ChallengeTask_Group2/wiki/2 Architecture) the implementation of the TreeController follows the strategy pattern. The implementation differs from the conventional pattern in that the Controller Context does not only use an implemented strategy of the TreeController, but also of the FileContentController.  
+The TreeController class deals with traversing, viewing and modifying the file system tree structure. As mentioned in the section [Architecture](/lisgie/ChallengeTask_Group2/wiki/2 Architecture) the implementation of the TreeController follows the strategy pattern. The implementation differs from the conventional pattern in that the Controller Context does not only use an implemented strategy of the TreeController, but also of the FileContentController.  
 This leaves the concrete implementation flexible and modular while at the same time providing a single class (the ControllerContext) which covers all the functionality needed by FUSE.
 
 The TreeController covers the functionalities that are concerned with traversing, viewing and modifying the linked tree structure consisting of file and directory nodes stored in the DHT. It's methods are mainly invoked via FUSE entry points.  
@@ -7,7 +7,8 @@ It does not at all deal with actual file contents, i.e. "blocks".
 ### Functionality
 The [TreeController interface](https://github.com/lisgie/ChallengeTask_Group2/blob/master/src/main/challengetask/group02/controllers/ITreeController.java) provides a clear overview of the functionality covered by the TreeController. While most methods are plain and simple, some may not be intuitively clear and others are of interest because of their implementation. These methods will be covered in detail below.
 
-**PathResolver.java: Entry resolvePath(String path) throws IOException, ClassNotFoundException, FsException {...}**
+**`PathResolver.java:`   
+Entry resolvePath(String path) throws IOException, ClassNotFoundException, FsException {...}**
 
 This method expects an absolute path starting at the root ("/"). It returns the last elemnt of this path. In our system, the root Entry node always has the key ZERO. First, this Directory Entry is downloaded from the DHT.  
 The `path` is split up into subpaths. The method iterates through this subpaths, always searching for the next child in the current Directory Entry.  
