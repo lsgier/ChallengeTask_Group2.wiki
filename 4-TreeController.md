@@ -13,3 +13,8 @@ This method expects an absolute path starting at the root ("/"). It returns the 
 The `path` is split up into subpaths. The method iterates through this subpaths, always searching for the next child in the current Directory Entry.  
 The current implementation uses a simple cache ([SimpleCache by Christian Schenk](http://www.christianschenk.org/blog/implementing-a-simple-cache-with-java/)) which is used to store previously resolved Entries with their whole path string as a key. Before anything else is done the cache is checked. The cache stores objects for a defined time.  
 This cache is important in certain situations. When a new file is uploaded into our file system hundreds of Blocks might have to be written and uploaded. Because of the atomicity of adding one Block, for each Block the File Entry has to be downloaded from the DHT, modified, and uploaded again. If a File is deep in the file system tree this means at least one DHT request for each sub folder for each Block. With the cache the path to the file has to be resolved only about once per second (depending on the cache expiration time).
+
+**public void renameEntry(String from, String to) throws ClassNotFoundException, FsException, IOException {...}**
+
+Moving Entries, including whole subtrees, is simple and cheap in our system. The only thing that needs to be done is to add the pointer to the Entry which is moved to the new parent and then remve the pointer from the old parent. No actual data needs to be moved around in the DHT.  
+The actual modification (downloading from the DHT, modifying and uploading again) is fully handled by the DHTPutGetHelper.
